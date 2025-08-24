@@ -1,0 +1,19 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+numbers = []
+for _ in range(10):
+    numbers.append(generate_random_number())
+
+print("Random numbers:", numbers)
+average = sum(numbers) / len(numbers)
+print("Average:", average)
+
+if average > 50:
+    print("The average is greater than 50")
+else:
+    print("The average is less than or equal to 50")
+```
